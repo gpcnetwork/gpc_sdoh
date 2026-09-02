@@ -1,6 +1,6 @@
 ﻿COLUMN_NAME,ATTR_ID,COLUMN_DESCRIPTION,COLUMN_VALUE_ENCODING,COLUMN_CATEGORY
-SITE_ID,,Identifier column defined in the table specification; no 4-digit Acxiom Attribute Identifier is present in the column name.,,Table Identifier
-PATID,,Identifier column defined in the table specification; no 4-digit Acxiom Attribute Identifier is present in the column name.,,Table Identifier
+SITE_ID,,site identifier,,Table Identifier
+PATID,,masked patient identifier,,Table Identifier
 INPUT_NUMBER_OF_SOURCES_NAME_ADDRESS_3027,3027,Inferred from column name: Number of source records contributing to or supporting the name address information.,,Inferred from column name
 INPUT_ADDRESS_TYPE_INDICATOR_3001,3001,Inferred from column name: Indicator of whether the record or household meets the condition 'address type'.,,Inferred from column name
 INPUT_USE_CODE_3048,3048,Inferred from column name: Coded value representing use.,,Inferred from column name
